@@ -1,0 +1,8 @@
+sources:
+  - ScribblyCursive.glyphs
+familyName: Scribbly Cursive
+buildVariable: false
+buildStatic: true
+buildOTF: false
+buildWebfont: false
+autohintTTF: false

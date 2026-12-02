@@ -1,0 +1,10 @@
+venv/
+build.stamp
+out/
+__pycache__/
+*.pyc
+instance_ufo/
+master_ufo/
+sources/build.ninja
+sources/.ninja_log
+sources/instance_ufos/
